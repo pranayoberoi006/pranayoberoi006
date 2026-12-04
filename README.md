@@ -100,11 +100,6 @@
     - Mobile-first curated digital exploration guide for travelers featuring distance calculators, transit modes, and categorized local directories on constrained networks.  
     - **Tech Stack:** React.js • Tailwind CSS • Serverless Edge Architecture
 
-13. **ParkSync**  
-    *Smart Parking Automation & Slot Management Platform*  
-    - Automated digital parking operations system replacing manual paper slips with vehicle license logging, slot tracking, and duration-based rate computation.  
-    - **Tech Stack:** React.js Operator Console • Node.js Rate Engine • MongoDB Atlas
-
 ---
 
 ### 💻 Technical Arsenal & Stack
