@@ -34,6 +34,17 @@
 
 ---
 
+### 📦 Open-Source Packages & CLI Tooling (NPM Ecosystem)
+
+| Package | Install Command | Description |
+| :--- | :--- | :--- |
+| **`create-pranex`** | `npx create-pranex@latest` | Interactive Node.js CLI tool (`@clack/prompts`) that scaffolds production-ready multi-tenant SaaS starters pre-wired with the Pranex suite. |
+| **`@pranex/tenant-kit`** | `npm i @pranex/tenant-kit` | Multi-tenant SaaS security & routing engine featuring subdomain/custom-domain resolution, `AsyncLocalStorage` context isolation, zero-leak DB query guards, and plan quota gating. |
+| **`@pranex/india-utils`** | `npm i @pranex/india-utils` | Zero-dependency Indian fintech & compliance toolkit with Verhoeff Aadhaar, Mod-36 GSTIN, PAN/IFSC/UPI checksum validators, CGST/SGST/IGST engine, and INR currency-to-words formatting. |
+| **`@pranex/shield`** | `npm i @pranex/shield` | Lightweight API security primitives offering database-less stateless HMAC-SHA256 OTP auth, sliding-window rate limiting, native `scrypt` password hashing, and prefixed API key generation. |
+
+---
+
 ### 🚀 Production Systems & Flagship Projects (All 13 Deployed Architectures)
 
 #### 🌟 Flagship & Core Platforms
@@ -107,6 +118,7 @@
 #### Languages & Core Engineering
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
