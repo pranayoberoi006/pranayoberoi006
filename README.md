@@ -113,13 +113,13 @@
 
 13. **[Pranex Voice AI](https://pranexvoiceai.vercel.app)**  
     *Real-Time Bi-Directional Voice-to-Voice AI Assistant*  
-    - Full-duplex voice assistant with 16kHz/24kHz PCM streaming, instant barge-in interruption, mobile-first UI, and a hidden admin dashboard with MongoDB-backed global kill-switches.  
-    - **Tech Stack:** React • TypeScript • Web Audio API • Gemini Multimodal Live API • MongoDB
+    - Full-duplex voice assistant with 16kHz/24kHz PCM streaming, instant barge-in interruption, mobile-first UI, and a hidden admin dashboard with global kill-switches.  
+    - **Tech Stack:** React • TypeScript • Web Audio API • WebSockets • Real-Time Voice Streaming
 
 14. **Pranex PageLens**  
     *Manifest V3 Chrome Side-Panel Copilot & DOM/CSS Inspector (v1.1.0)*  
-    - Chrome extension combining a secure serverless AI page summarizer/Q&A copilot, right-click text explainer, and local inspector for tech stack, SEO checks, brand hex colors, and fonts.  
-    - **Tech Stack:** Chrome Manifest V3 • TypeScript • Side Panel API • Serverless AI • DOM/CSS Engine
+    - Chrome extension combining an AI page summarizer/Q&A copilot, right-click text explainer, and local inspector for tech stack, SEO checks, brand hex colors, and fonts.  
+    - **Tech Stack:** Chrome Manifest V3 • TypeScript • Side Panel API • DOM/CSS Engine
 
 ---
 
