@@ -45,7 +45,7 @@
 
 ---
 
-### 🚀 Production Systems & Flagship Projects (All 13 Deployed Architectures)
+### 🚀 Production Systems & Flagship Projects (All 14 Deployed Architectures)
 
 #### 🌟 Flagship & Core Platforms
 1. **[Pranex Technologies](https://github.com/pranayoberoi006)**  
@@ -110,6 +110,16 @@
     *Smart City Tourism & Local Regional Discovery Engine*  
     - Mobile-first curated digital exploration guide for travelers featuring distance calculators, transit modes, and categorized local directories on constrained networks.  
     - **Tech Stack:** React.js • Tailwind CSS • Serverless Edge Architecture
+
+13. **[Pranex Voice AI](https://pranexvoiceai.vercel.app)**  
+    *Real-Time Bi-Directional Voice-to-Voice AI Assistant*  
+    - Full-duplex voice assistant with 16kHz/24kHz PCM streaming, instant barge-in interruption, mobile-first UI, and a hidden admin dashboard with MongoDB-backed global kill-switches.  
+    - **Tech Stack:** React • TypeScript • Web Audio API • Gemini Multimodal Live API • MongoDB
+
+14. **Pranex PageLens**  
+    *Manifest V3 Chrome Side-Panel Copilot & DOM/CSS Inspector (v1.1.0)*  
+    - Chrome extension combining a secure serverless AI page summarizer/Q&A copilot, right-click text explainer, and local inspector for tech stack, SEO checks, brand hex colors, and fonts.  
+    - **Tech Stack:** Chrome Manifest V3 • TypeScript • Side Panel API • Serverless AI • DOM/CSS Engine
 
 ---
 
