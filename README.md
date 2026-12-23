@@ -113,7 +113,7 @@
 
 13. **[Pranex Voice AI](https://pranexvoiceai.vercel.app)**  
     *Real-Time Bi-Directional Voice-to-Voice AI Assistant*  
-    - Full-duplex voice assistant with 16kHz/24kHz PCM streaming, instant barge-in interruption, mobile-first UI, and a hidden admin dashboard with global kill-switches.  
+    - Full-duplex voice assistant with 16kHz/24kHz PCM streaming, instant barge-in interruption, and a responsive, mobile-first UI.  
     - **Tech Stack:** React • TypeScript • Web Audio API • WebSockets • Real-Time Voice Streaming
 
 14. **Pranex PageLens**  
