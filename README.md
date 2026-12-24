@@ -45,7 +45,7 @@
 
 ---
 
-### 🚀 Production Systems & Flagship Projects (All 14 Deployed Architectures)
+### 🚀 Production Systems & Flagship Projects (All 15 Deployed Architectures)
 
 #### 🌟 Flagship & Core Platforms
 1. **[Pranex Technologies](https://github.com/pranayoberoi006)**  
@@ -120,6 +120,11 @@
     *Manifest V3 Chrome Side-Panel Copilot & DOM/CSS Inspector (v1.1.0)*  
     - Chrome extension combining an AI page summarizer/Q&A copilot, right-click text explainer, and local inspector for tech stack, SEO checks, brand hex colors, and fonts.  
     - **Tech Stack:** Chrome Manifest V3 • TypeScript • Side Panel API • DOM/CSS Engine
+
+15. **[Pranex Meet](https://pranex-meet.onrender.com/)**  
+    *Zero-Login Peer-to-Peer WebRTC Collaboration & Live Coding Room*  
+    - Peer-to-peer WebRTC video and screen-sharing room featuring a real-time synced C++/Python/Java code compiler, collaborative whiteboard, and live admin controls.  
+    - **Tech Stack:** WebRTC • WebSockets • React • Node.js • Multi-Language Code Compiler
 
 ---
 
